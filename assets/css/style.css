@@ -3419,12 +3419,17 @@ details[open]>summary .course-toggle::after {
   line-height: 1.78;
 }
 
-.leadership-team-grid {
+/* .leadership-team-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 18px;
-}
+} */
 
+.leadership-team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 24px;
+}
 .leadership-team-card {
   overflow: hidden;
   border: 1px solid var(--line);

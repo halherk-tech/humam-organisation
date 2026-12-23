@@ -54,9 +54,8 @@ Confirm that each test appears in the correct Formspark form and reaches the int
 
 - `assets/images/humam-alherk.webp` — Humam Alherk
 - `assets/images/academy-partner.jpeg` — Hadeel Wardeh
-- `assets/images/system-development-partner.jpeg` — Muhamed Kheer Abo Khalaf
 
-The Muhamed image is the current temporary image. To replace it later without editing HTML, prepare the new portrait as WebP, keep the exact filename `system-development-partner.jpeg`, and replace the file in `assets/images`.
+The image is the current temporary image. To replace it later without editing HTML, prepare the new portrait as WebP, keep the exact filename `system-development-partner.jpeg`, and replace the file in `assets/images`.
 
 ## SEO and technical files
 
